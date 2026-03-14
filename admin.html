@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Administracion - Cafetín</title>
+</head>
+<body>
+    <div id="adminInterface" class="container-admin">  
+        <h1>Gestión del Cafetín</h1>
+        
+        <div class="grid-admin">
+            <div class="tarjeta-admin">
+                <h2>Añadir al Menú</h2>
+                <form id="formAgregar">
+                    <input type="text" id="nombreNuevo" placeholder="Nombre del producto" required>
+                    <input type="number" id="precioNuevo" step="0.01" placeholder="Precio ($)" required>
+                    <input type="text" id="urlImagen" placeholder="URL de la imagen (carpeta imagenes/)" required>
+                    <button type="submit" class="btn-admin agregar">Guardar Producto</button>
+                </form>
+            </div>
+
+            <div class="tarjeta-admin">
+                <h2>Eliminar del Menú</h2>
+                <p>Seleccione un producto para retirar:</p>
+                <select id="listaEliminar">
+                    <option value="Empanada">Empanada</option>
+                    <option value="Arepas">Arepas</option>
+                    <option value="Donnuts">Donnuts</option>
+                    <option value="Brownies">Brownies</option>
+                    <option value="Café">Café</option>
+                    <option value="Jugo">Jugo</option>
+                    <option value="Malta">Malta</option>
+                    <option value="Té">Té</option>
+                </select>
+                <button id="btnEliminar" class="btn-admin eliminar">Eliminar Seleccionado</button>
+            </div>
+
+            <div class="tabla-admin-contenedor">
+                <h2>Productos en Inventario</h2>
+                <table class="tabla-gestion">
+                    <thead>
+                        <tr>
+                            <th>Imagen</th>
+                            <th>Producto</th>
+                            <th>Precio</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="TablaAdmin">
+
+                        <tr>
+                            <td><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBds6LPYRkJfhfAOwhIrbXaWkdiCynr3YRQwk4Lwy3EpKi96I_qJw594Ahc-IiWVH6B4Qj8hYWlxQtKw-g0nZgR7AyvlimsNYZTKYE8JJaF4zJq7b-DkFwhLQgGEMNbhnoo3p675cSBswEcTCpKAtRgR0Ro7-9jW4gxHq5CmgLwCABYWfcZpHXpz3qvQ/s16000-rw/empanadas-venezolanas.JPG" class="img-tabla" alt="Empanada"></td>
+                            <td>Empanada</td>
+                            <td>$1.50</td>
+                            <td><span class="tag activo">Activo</span></td>
+                        </tr>
+
+                        <tr>
+                            <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS5E7C4y571_IFAmvzCyxMbXaUMm2pDc1sng&s" class="img-tabla" alt="Arepas"></td>
+                            <td>Arepas</td>
+                            <td>$2.50</td>
+                            <td><span class="tag activo">Activo</span></td>
+                        </tr>
+                        
+                        <tr>
+                            <td><img src="https://www.biggerbolderbaking.com/wp-content/uploads/2021/07/Baked-Doughnuts-thumbnail-500x500.jpg" class="img-tabla" alt="Donnuts"></td>
+                            <td>Donnuts</td>
+                            <td>$2.00</td>
+                            <td><span class="tag activo">Activo</span></td>
+                        </tr>
+
+                        <tr>
+                            <td><img src="https://sugarspunrun.com/wp-content/uploads/2019/08/Homemade-Brownies-Recipe-1-of-1.jpg" class="img-tabla" alt="Brownies"></td>
+                            <td>Brownies</td>
+                            <td>$2.60</td>
+                            <td><span class="tag activo">Activo</span></td>
+                        </tr>
+
+                        <tr>
+                            <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXSZZaWn1hmQFBMor5y-eOce8iRyK_CG48eg&s" class="img-tabla" alt="Café"></td>
+                            <td>Café</td>
+                            <td>$1.20</td>
+                            <td><span class="tag activo">Activo</span></td>
+                        </tr>
+
+                        <tr>
+                            <td><img src="https://media3.bosch-home.com/Images/600x/MCIM02716002_jugo-de-papaya-platano-y-naranja.jpg" class="img-tabla" alt="Jugo"></td>
+                            <td>Jugo</td>
+                            <td>$2.00</td>
+                            <td><span class="tag activo">Activo</span></td>
+                        </tr>
+
+                        <tr>
+                            <td><img src="https://www.mamafoods.com/cdn/shop/files/1f2f583e2abccc3474275d51cfb3d3aa_ddf7c3b0-0552-43d9-853a-032f6803e861.png?v=1700629129&width=480" class="img-tabla" alt="Malta"></td>
+                            <td>Malta</td>
+                            <td>$1.30</td>
+                            <td><span class="tag activo">Activo</span></td>
+                        </tr>
+
+                        <tr>
+                            <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7yScgjDMdqJTfBfN7om2W8dT4mUokSaL-hoNSt_U_pdlrv-pljBdOhndpvOWbSbTsKgo&usqp=CAU" class="img-tabla" alt="Té"></td>
+                            <td>Té</td>
+                            <td>$1.80</td>
+                            <td><span class="tag activo">Activo</span></td>
+                        </tr>
+
+
+                    </tbody>
+                </table>
+            </div>
+
+
+        </div>
+
+
+
+
+
+
+
+    <div class="footer-acciones">
+    <button id="btnLogOut" class="btn-logout">Cerrar Sesión</button>
+    </div>
+
+    <script src="Script.js"></script>
+</body>
+</html>

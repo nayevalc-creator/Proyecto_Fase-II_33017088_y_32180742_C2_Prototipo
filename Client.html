@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Cafetín Central</title>
+</head>
+
+ <div id="clientInterface" style="display:block">
+
+        <div id="menu">
+            <h1>Menú</h1>
+
+            <div id="platos" class="tipoProducto">
+                <h2 class="nombreTipoProducto">Platos</h2>
+                
+                <section id="gridPlatos" class="gridProductos">
+                   
+                    <div id="tarjetaEmpanadas" class="tarjetaProducto">
+                        <img class="imagenProducto" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBds6LPYRkJfhfAOwhIrbXaWkdiCynr3YRQwk4Lwy3EpKi96I_qJw594Ahc-IiWVH6B4Qj8hYWlxQtKw-g0nZgR7AyvlimsNYZTKYE8JJaF4zJq7b-DkFwhLQgGEMNbhnoo3p675cSBswEcTCpKAtRgR0Ro7-9jW4gxHq5CmgLwCABYWfcZpHXpz3qvQ/s16000-rw/empanadas-venezolanas.JPG">
+                        <h3 class="nombreProducto">Empanadas</h3>
+                        <p class="precioProducto">1.50$</p>
+                        <button class="btn-agregar">Añadir al Carrito</button>
+                    </div>
+
+                    <div id="tarjetaArepas" class="tarjetaProducto">
+                        <img class="imagenProducto" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS5E7C4y571_IFAmvzCyxMbXaUMm2pDc1sng&s" >
+                        <h3 class="nombreProducto">Arepas</h3>
+                        <p class="precioProducto">2.50$</p>
+                        <button class="btn-agregar">Añadir al Carrito</button>
+                    </div>
+
+                    <div id="tarjetaDonnuts" class="tarjetaProducto">
+                        <img class="imagenProducto" src="https://www.biggerbolderbaking.com/wp-content/uploads/2021/07/Baked-Doughnuts-thumbnail-500x500.jpg" >
+                        <h3 class="nombreProducto">Donnuts</h3>
+                        <p class="precioProducto">2.00$</p>
+                        <button class="btn-agregar">Añadir al Carrito</button>
+                    </div>
+
+                    <div id="tarjetaBrownies" class="tarjetaProducto">
+                            
+                        <img class="imagenProducto" src="https://sugarspunrun.com/wp-content/uploads/2019/08/Homemade-Brownies-Recipe-1-of-1.jpg" >
+                        <h3 class="nombreProducto">Brownies</h3>
+                        <p class="precioProducto">2.60$</p>
+                        <button class="btn-agregar">Añadir al Carrito</button>
+                    </div>
+
+                </section>
+            </div>
+
+            <div id="gridBebidas" class="tipoProducto">
+                <h2 class="nombreTipoProducto">Bebidas</h2>
+                <section class="gridProductos">
+                    
+                    <div id="tarjetaCafe" class="tarjetaProducto">
+                        <img class="imagenProducto" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXSZZaWn1hmQFBMor5y-eOce8iRyK_CG48eg&s" >
+                        <h3 class="nombreProducto">Café</h3>
+                        <p class="precioProducto">1.20$</p>
+                        <button class="btn-agregar">Añadir al Carrito</button>
+                    </div>
+                    
+                     <div id="tarjetaJugo" class="tarjetaProducto">
+                        <img class="imagenProducto" src="https://media3.bosch-home.com/Images/600x/MCIM02716002_jugo-de-papaya-platano-y-naranja.jpg" >
+                        <h3 class="nombreProducto">Jugo Natural</h3>
+                        <p class="precioProducto">2.00$</p>
+                        <button class="btn-agregar">Añadir al Carrito</button>
+                    </div>
+
+                    <div id="tarjetaMalta" class="tarjetaProducto">
+                        <img class="imagenProducto" src="https://www.mamafoods.com/cdn/shop/files/1f2f583e2abccc3474275d51cfb3d3aa_ddf7c3b0-0552-43d9-853a-032f6803e861.png?v=1700629129&width=480" >
+                        <h3 class="nombreProducto">Malta</h3>
+                        <p class="precioProducto">1.30$</p>
+                        <button class="btn-agregar">Añadir al Carrito</button>
+                    </div>
+
+                    <div id="tarjetaTe" class="tarjetaProducto">
+                        <img class="imagenProducto" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7yScgjDMdqJTfBfN7om2W8dT4mUokSaL-hoNSt_U_pdlrv-pljBdOhndpvOWbSbTsKgo&usqp=CAU" >
+                        <h3 class="nombreProducto">Té</h3>
+                        <p class="precioProducto">1.80$</p>
+                        <button class="btn-agregar">Añadir al Carrito</button>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <div class="punto-contenedor">
+            <p>¡Hola Cliente! Tienes <strong>150 puntos</strong> acumulados</p>                
+        </div>
+
+        <div id="carrito">
+
+            <h1>Carrito</h1>
+
+            <div class="contenedorCarrito">
+                <h2 style="display:block">Cantidad de productos</h2>
+                <div id="contadorCarrito">0</div>
+            </div>
+
+            <div class="contenedorCarrito">
+                <h2>Subtotal</h2>
+                <div id="subtotalCarrito">0</div>
+            </div>
+
+            
+            <h2 style="margin-top: 30px">Lista de productos</h2>
+            <p id="listaCarrito" class="contenedorCarrito">Carrito vacío</p>
+            
+
+        </div>
+
+        <section id="historialSection" class="section-cliente" style="margin-top: 80px">
+            <h1>Historial de Compras</h1>
+            <table class="tabla-historial" style="font-size: 20px">
+                <thead>
+                    <tr><th>Fecha</th><th>Pedido</th><th>Total</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>10/03/2026</td><td>2 Empanadas, 1 Café</td><td>3.50$</td></tr>
+                    <tr><td>8/03/2026</td><td>1 Dona, 1 Malta, 1 Brownies</td><td>5.90$</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </div> 
+
+
+
+    <div class="footer-acciones">
+    <button id="btnLogOut" class="btn-logout">Cerrar Sesión</button>
+    </div>
+
+
+
+    <script src="Script.js"></script>
+    <script src="clientScript.js"></script>
+</body> 
+</html>

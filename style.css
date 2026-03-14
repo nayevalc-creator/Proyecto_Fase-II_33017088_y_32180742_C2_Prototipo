@@ -1,0 +1,466 @@
+:root {
+    --primario: #7b2cbf;
+    --secundario: #f3d8fe;
+    --fondo: #a5b1bd;
+    --texto: #333;
+    --error: #ff4d4d;
+    --sombra: rgba(0, 0, 0, 0.1);
+}
+
+
+body{
+    background: var(--fondo);
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: var(--texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/*INTERFAZ LOGIN*/
+
+#loginInterface {
+margin-top: 15rem;
+margin-bottom: 15rem;
+display: flex;
+justify-content: center;
+align-items: center;
+height: auto;
+width: 100;
+background: var(--secundario);
+padding: 5rem;
+box-shadow: 0 15px 35px var(--sombra);
+border-radius: 15px;
+}
+
+
+#loginForm{
+    display: block;
+    flex-direction: row; 
+    
+    text-align: left;
+    background: var(--blanco);
+    border-radius: 15px;
+    width: 320px;
+}
+
+#loginForm h2{
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--primario)
+}
+
+#loginForm input{
+    width:100%;
+    padding: 12px;
+    margin: 5px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    
+}
+
+#loginorForm input:focus {
+    border-color: var(--primario);
+}
+
+#loginButton{
+    display: block;
+    padding: 12px;
+    border: none;
+    background-color: var(--primario);
+    color: white;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: background 0.3s;
+}
+
+#loginButton:hover {
+    background-color: #5a189a;
+}
+
+#loginError {
+    color: var(--error);
+    font-size: 16px;
+    text-align: left;
+    
+}
+
+
+.btn-logout {
+    position: absolute; 
+    top: 20px;          
+    right: 20px;        
+    margin: 0;      
+    z-index: 1000;      
+    
+    background-color: var(--primario); 
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn-logout:hover {
+    background-color: #5a189a;
+}
+
+
+
+/*intefaz cliente*/
+
+#menu {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: var(--secundario);
+    border-radius: 20px;
+    box-shadow: 0 4px 20px var(--texto);   
+}
+
+#menu h1 {
+    color: var(--primario);
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5rem;   
+}
+
+
+/*Catalogo - platos y bebidas*/
+.tipoProducto {
+    margin-bottom: 50px;
+}
+
+.nombreTipoProducto {
+    font-size: 1.8rem;
+    color: #444;
+    border-left: 6px solid var(--primario);
+    padding-left: 15px;
+   margin-bottom: 25px;
+}
+
+.gridProductos {
+    display:grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 30px;
+} 
+
+.tarjetaProducto{
+    align-items: center;
+    background: #fff;
+    border-radius: 15px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #eee;
+    transition: transform 0.3s ease, box-shadow 0,3s ease;
+}
+
+.tarjetaProducto:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-color: var(--secundario);
+}
+
+.nombreProducto {
+    font-size: 1.3rem;
+    color: #333;
+    font-weight: 600;
+    text-align: center;
+    margin: 10px 0;
+} 
+
+.imagenProducto {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.precioProducto {
+    color: var(--primario);
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.btn-agregar {
+    background-color: var(--secundario);
+    border: 1px solid var(--primario);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-agregar:hover {
+    background-color: var(--primario);
+    color: white;
+}
+
+.puntos-contenedor {
+    background-color: var(--secundario);
+    border: 2px dashed var(--primario);
+    padding: 1rem;
+    text-align: center;
+    border-radius: 10px;
+    margin: 20px auto;
+    max-width: 800px;
+}
+
+.seccion-cliente {
+    max-width: 1000px;
+    margin: 30px auto;
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0,4px, 15px var(--sombra);
+}
+
+
+#listaCarrito{
+    border-top: 1px solid white;
+    padding: 1rem 0;
+    min-height: 50px;
+}
+
+.total-contenedor{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 2px var(--fondo);
+    padding-top: 1rem;
+}
+
+.btn-pagar{
+    background-color: #27ae60;
+    color: white;
+    border:none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.tabla-historial {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.tabla-historial th, .tabla-historial td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.tabla-historial th {
+    background-color: var(--fondo);
+    color: var(--primario);
+}
+
+
+.contenedorCarrito {
+    background-color: var(--secundario);
+    padding: 20px;
+    padding-top: 10px;
+    margin: 20px 0px 20px 0px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px var(--texto);
+    
+
+}
+
+#listaCarrito {
+    min-height: 100px;
+    padding: 30px;
+}
+
+#contadorCarrito {
+    font-size: 30px;
+}
+#subtotalCarrito {
+    font-size: 30px;
+}
+
+
+/*Interfaz Caja*/
+.container-caja {
+    background-color: #f4f4f9;
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 500px;
+    margin: 50px auto;
+    box-shadow: var(--sombra);
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.grid-caja {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.btn-producto {
+    background-color: var(--primario);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-producto:hover {
+    background-color: var(--primario);
+}
+
+.mensaje-exito {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+    border: 1px solid #c3e6cb;
+    font-weight: bold;
+}
+
+.total-texto {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+}
+
+#btnEmitirRecibo {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: var(--texto);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+#btnEmitirRecibo:hover {
+    background-color: #333;
+}
+
+#reciboConfirmacion {
+    background-color: #d4edda; 
+    color: #155724;         
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 10px;
+    border: 1px solid #c3e6cb;
+    text-align: center;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+
+/*Interfaz Admin*/
+
+body:has(#adminInterface) {
+    display: block; 
+    height: auto;
+    padding: 60px;
+}
+
+#adminInterface {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+#adminInterface h1 {
+    text-align: center; 
+    color: black;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.admin-controles {
+    margin-bottom: 80px;
+}
+
+.admin-controles h2 {
+    font-size: 2rem;
+    margin: 20px 0 10px 0;
+    color: var(--sombra);
+}
+
+#formAgregar, .eliminar-zona {
+    display: center;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+#formAgregar input, #listaEliminar {
+    padding: 8px;
+    border: 1px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.tabla-admin-contenedor {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: var(--sombra)
+}
+
+.tabla-admin-contenedor h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+}
+
+.tabla-gestion {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabla-gestion thead tr {
+    background-color: #f3e5f5; 
+}
+
+.tabla-gestion th {
+    color: var(--primario);
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+}
+
+.tabla-gestion td {
+    padding: 20px 15px;
+    border-bottom: 1px solid #eee;
+    color: #555;
+}
+
+.img-tabla {
+    width: 120px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
